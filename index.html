@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glow Up Masculino — O Protocolo Completo</title>
+<meta name="description" content="O manual definitivo para transformar corpo, pele, estilo e presença em 90 dias. 81 páginas, 20 capítulos e 5 bônus.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d0f13'/><text x='16' y='23' font-family='Arial' font-size='15' font-weight='bold' fill='%23c8a24b' text-anchor='middle'>GU</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#20232a; --ink-soft:#3b3f49; --paper:#faf8f3; --paper-2:#f3efe6;
+  --dark:#0d0f13; --dark-2:#171a21; --gold:#c8a24b; --gold-deep:#a8842f;
+  --gold-soft:#e7d3a1; --muted:#6c6f78; --line:#e6e0d4; --white:#fff;
+}
+*{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; }
+section[id]{ scroll-margin-top:76px; }
+body{ font-family:'Inter',Arial,sans-serif; color:var(--ink); background:var(--paper);
+  font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased; }
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+.wrap{ width:100%; max-width:1080px; margin:0 auto; padding:0 22px; }
+h1,h2,h3,h4{ font-family:'Oswald',sans-serif; font-weight:700; line-height:1.1; text-transform:uppercase; }
+.eyebrow{ font-family:'Oswald',sans-serif; font-weight:500; text-transform:uppercase;
+  letter-spacing:3px; font-size:13px; color:var(--gold-deep); }
+.section{ padding:84px 0; }
+.section--dark{ background:var(--dark); color:#e8e3d7; }
+.section--alt{ background:var(--paper-2); }
+.center{ text-align:center; }
+
+/* ---------- Buttons ---------- */
+.btn{ display:inline-flex; align-items:center; gap:10px; font-family:'Oswald',sans-serif;
+  font-weight:600; text-transform:uppercase; letter-spacing:1.2px; font-size:15px;
+  background:var(--gold); color:#1a1305; padding:16px 30px; border-radius:8px;
+  border:none; cursor:pointer; transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  box-shadow:0 10px 26px -10px rgba(200,162,75,.7); }
+.btn:hover{ transform:translateY(-2px); background:var(--gold-soft); box-shadow:0 16px 34px -12px rgba(200,162,75,.85); }
+.btn--lg{ font-size:17px; padding:19px 40px; }
+.btn--ghost{ background:transparent; color:var(--gold); border:1.5px solid rgba(200,162,75,.5); box-shadow:none; }
+.btn--ghost:hover{ background:rgba(200,162,75,.12); color:var(--gold-soft); }
+.btn-note{ font-size:13px; color:var(--muted); margin-top:12px; }
+
+/* ---------- Header ---------- */
+header{ position:sticky; top:0; z-index:50; background:rgba(13,15,19,.92);
+  backdrop-filter:blur(8px); border-bottom:1px solid rgba(200,162,75,.18); }
+.nav{ display:flex; align-items:center; justify-content:space-between; height:64px; }
+.logo{ display:flex; align-items:center; gap:11px; color:#fff; }
+.logo .mono{ font-family:'Oswald',sans-serif; font-weight:700; font-size:15px; letter-spacing:1px;
+  color:var(--gold); border:1.5px solid var(--gold); width:34px; height:34px; border-radius:5px;
+  display:flex; align-items:center; justify-content:center; }
+.logo .name{ font-family:'Oswald',sans-serif; font-weight:600; text-transform:uppercase;
+  letter-spacing:2px; font-size:14px; color:#fff; }
+.nav .btn{ padding:11px 22px; font-size:13px; }
+@media(max-width:560px){ .logo .name{ display:none; } }
+
+/* ---------- Hero ---------- */
+.hero{ background:
+    radial-gradient(120% 90% at 85% -10%, rgba(200,162,75,.16), transparent 55%),
+    linear-gradient(165deg,#14171e 0%, #0d0f13 60%, #090a0d 100%);
+  color:#e8e3d7; padding:70px 0 84px; overflow:hidden; }
+.hero-grid{ display:grid; grid-template-columns:1.15fr .85fr; gap:54px; align-items:center; }
+.hero h1{ font-size:50px; color:#fff; margin:14px 0 18px; letter-spacing:-.5px; }
+.hero h1 .gold{ color:var(--gold); display:block; }
+.hero .sub{ font-size:19px; color:#cfc8b9; line-height:1.55; margin-bottom:26px; max-width:520px; }
+.hero .sub b{ color:#fff; font-weight:600; }
+.hero ul{ list-style:none; margin:0 0 30px; display:grid; gap:11px; }
+.hero li{ display:flex; align-items:flex-start; gap:11px; font-size:16px; color:#ddd6c8; }
+.tick{ flex:0 0 22px; width:22px; height:22px; border-radius:50%; background:rgba(200,162,75,.16);
+  display:inline-flex; align-items:center; justify-content:center; margin-top:1px; }
+.tick svg{ width:12px; height:12px; }
+.hero .cta-row{ display:flex; flex-direction:column; align-items:flex-start; gap:6px; }
+
+/* cover mockup */
+.cover-wrap{ position:relative; display:flex; justify-content:center; }
+.cover-wrap::before{ content:""; position:absolute; inset:-8% -6% -6% -6%;
+  background:radial-gradient(closest-side, rgba(200,162,75,.30), transparent 72%); filter:blur(8px); }
+.cover-wrap img{ position:relative; width:300px; max-width:80%; border-radius:6px;
+  box-shadow:0 40px 70px -24px rgba(0,0,0,.75), 0 0 0 1px rgba(255,255,255,.06);
+  transform:perspective(1400px) rotateY(-11deg) rotateX(2deg); }
+
+/* ---------- Trust strip ---------- */
+.trust{ background:var(--dark-2); color:#cfc8b9; border-top:1px solid rgba(200,162,75,.14); }
+.trust .wrap{ display:flex; flex-wrap:wrap; justify-content:center; gap:14px 34px; padding:20px 22px; }
+.trust span{ font-family:'Oswald',sans-serif; text-transform:uppercase; letter-spacing:1.5px;
+  font-size:12.5px; color:var(--gold-soft); display:flex; align-items:center; gap:8px; }
+.trust span::before{ content:""; width:7px; height:7px; background:var(--gold); border-radius:50%; transform:rotate(45deg); }
+
+/* ---------- Section heads ---------- */
+.shead{ max-width:680px; margin:0 auto 50px; text-align:center; }
+.shead h2{ font-size:36px; margin:10px 0 14px; color:var(--ink); }
+.section--dark .shead h2{ color:#fff; }
+.shead p{ color:var(--muted); font-size:18px; }
+.section--dark .shead p{ color:#bcb6a8; }
+.rule{ width:54px; height:3px; background:var(--gold); margin:0 auto; }
+
+/* ---------- Problem ---------- */
+.pains{ display:grid; grid-template-columns:repeat(2,1fr); gap:16px; max-width:880px; margin:0 auto; }
+.pain{ background:var(--dark-2); border:1px solid rgba(255,255,255,.06); border-left:3px solid var(--gold-deep);
+  border-radius:10px; padding:20px 22px; color:#d7d1c4; font-size:16px; }
+.pain b{ color:#fff; }
+
+/* ---------- Pillars ---------- */
+.cards{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.card{ background:var(--white); border:1px solid var(--line); border-radius:14px; padding:30px 26px;
+  transition:transform .15s ease, box-shadow .15s ease; }
+.card:hover{ transform:translateY(-4px); box-shadow:0 22px 40px -26px rgba(0,0,0,.3); }
+.card .num{ font-family:'Oswald',sans-serif; font-weight:700; font-size:20px; color:var(--gold);
+  border:2px solid var(--gold); width:50px; height:50px; border-radius:10px;
+  display:flex; align-items:center; justify-content:center; margin-bottom:18px; }
+.card h3{ font-size:20px; color:var(--ink); margin-bottom:9px; }
+.card p{ color:var(--ink-soft); font-size:15.5px; }
+
+/* ---------- Inside / list ---------- */
+.inside{ display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:center; }
+.inside h2{ font-size:34px; color:var(--ink); margin-bottom:18px; }
+.parts{ list-style:none; display:grid; gap:14px; }
+.parts li{ display:flex; gap:14px; align-items:flex-start; }
+.parts .pn{ font-family:'Oswald',sans-serif; font-weight:700; color:var(--gold-deep); font-size:15px;
+  background:var(--paper-2); border:1px solid var(--line); border-radius:7px; padding:5px 10px; min-width:40px; text-align:center; }
+.parts b{ display:block; color:var(--ink); font-family:'Oswald',sans-serif; text-transform:uppercase; letter-spacing:.5px; font-size:15px; }
+.parts span{ color:var(--muted); font-size:14.5px; }
+.statbox{ background:var(--dark); color:#e8e3d7; border-radius:16px; padding:34px; }
+.statbox .row{ display:flex; justify-content:space-between; align-items:baseline; padding:14px 0; border-bottom:1px solid rgba(255,255,255,.08); }
+.statbox .row:last-child{ border-bottom:none; }
+.statbox .k{ color:#bcb6a8; font-size:15px; }
+.statbox .v{ font-family:'Oswald',sans-serif; font-weight:700; font-size:26px; color:var(--gold); }
+
+/* ---------- Bonuses ---------- */
+.bonus-list{ display:grid; grid-template-columns:repeat(2,1fr); gap:16px; max-width:900px; margin:0 auto; }
+.bonus{ display:flex; gap:16px; background:var(--white); border:1px solid var(--line); border-radius:12px; padding:20px 22px; }
+.bonus .tag{ font-family:'Oswald',sans-serif; font-weight:700; color:#1a1305; background:var(--gold);
+  border-radius:7px; padding:6px 11px; height:fit-content; font-size:14px; }
+.bonus h4{ font-size:17px; color:var(--ink); margin-bottom:4px; text-transform:none; font-family:'Oswald',sans-serif; }
+.bonus p{ color:var(--ink-soft); font-size:14.5px; }
+
+/* ---------- For whom ---------- */
+.whom{ display:grid; grid-template-columns:1fr 1fr; gap:22px; max-width:900px; margin:0 auto; }
+.whom .col{ background:var(--white); border:1px solid var(--line); border-radius:14px; padding:28px; }
+.whom h3{ font-size:19px; margin-bottom:16px; display:flex; align-items:center; gap:10px; }
+.whom ul{ list-style:none; display:grid; gap:11px; }
+.whom li{ display:flex; gap:10px; font-size:15.5px; color:var(--ink-soft); }
+.mark{ flex:0 0 20px; width:20px; height:20px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; margin-top:1px; }
+.mark svg{ width:11px; height:11px; }
+.mark.yes{ background:rgba(93,138,79,.18); } .mark.yes svg{ stroke:#4f7a43; }
+.mark.no{ background:rgba(184,104,47,.16); } .mark.no svg{ stroke:#b8682f; }
+
+/* ---------- Offer ---------- */
+.offer-card{ max-width:560px; margin:0 auto; background:linear-gradient(180deg,#fff, #fbf8f1);
+  border:1px solid var(--line); border-radius:20px; overflow:hidden; box-shadow:0 40px 80px -40px rgba(0,0,0,.45); }
+.offer-top{ background:var(--dark); color:#e8e3d7; text-align:center; padding:26px; }
+.offer-top .badge{ display:inline-block; font-family:'Oswald',sans-serif; text-transform:uppercase; letter-spacing:2px;
+  font-size:12px; color:var(--gold); border:1px solid rgba(200,162,75,.4); border-radius:30px; padding:5px 14px; margin-bottom:14px; }
+.offer-top h3{ font-size:24px; color:#fff; }
+.offer-body{ padding:32px; }
+.offer-body .incl{ list-style:none; display:grid; gap:12px; margin-bottom:26px; }
+.offer-body .incl li{ display:flex; gap:11px; font-size:15.5px; color:var(--ink-soft); }
+.price{ text-align:center; margin-bottom:8px; }
+.price .old{ color:var(--muted); text-decoration:line-through; font-size:18px; }
+.price .now{ font-family:'Oswald',sans-serif; font-weight:700; font-size:54px; color:var(--ink); line-height:1; }
+.price .now small{ font-size:22px; vertical-align:super; }
+.price .terms{ color:var(--muted); font-size:14px; margin-top:6px; }
+.offer-body .btn{ width:100%; justify-content:center; margin-top:18px; }
+.guarantee{ display:flex; gap:14px; align-items:center; background:var(--paper-2); border:1px solid var(--line);
+  border-radius:12px; padding:16px 18px; margin-top:22px; }
+.guarantee .seal{ flex:0 0 46px; width:46px; height:46px; border-radius:50%; background:var(--dark);
+  color:var(--gold); font-family:'Oswald',sans-serif; font-weight:700; font-size:12px; line-height:1;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+.guarantee p{ font-size:14px; color:var(--ink-soft); }
+.guarantee b{ color:var(--ink); }
+
+/* ---------- FAQ ---------- */
+.faq{ max-width:760px; margin:0 auto; }
+.faq details{ border-bottom:1px solid var(--line); padding:6px 0; }
+.faq summary{ list-style:none; cursor:pointer; padding:16px 40px 16px 0; position:relative;
+  font-family:'Oswald',sans-serif; font-weight:600; font-size:17px; color:var(--ink); text-transform:none; }
+.faq summary::-webkit-details-marker{ display:none; }
+.faq summary::after{ content:"+"; position:absolute; right:6px; top:13px; font-size:24px; color:var(--gold-deep); font-weight:400; }
+.faq details[open] summary::after{ content:"−"; }
+.faq details p{ color:var(--ink-soft); font-size:15.5px; padding:0 30px 16px 0; }
+
+/* ---------- Final CTA ---------- */
+.final{ background:
+    radial-gradient(100% 80% at 50% -20%, rgba(200,162,75,.18), transparent 60%),
+    linear-gradient(160deg,#171a21,#0d0f13); color:#e8e3d7; text-align:center; }
+.final h2{ font-size:40px; color:#fff; margin-bottom:16px; }
+.final h2 .gold{ color:var(--gold); }
+.final p{ color:#cfc8b9; font-size:18px; max-width:560px; margin:0 auto 28px; }
+
+/* ---------- Footer ---------- */
+footer{ background:#090a0d; color:#8c8676; font-size:13px; padding:40px 0; }
+footer .wrap{ display:grid; gap:18px; }
+footer .frow{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px; align-items:center; }
+footer .disc{ border-top:1px solid rgba(255,255,255,.07); padding-top:18px; line-height:1.6; max-width:820px; }
+footer a{ color:var(--gold-soft); }
+
+/* ---------- Responsive ---------- */
+@media(max-width:860px){
+  .hero-grid{ grid-template-columns:1fr; gap:40px; text-align:center; }
+  .hero .sub{ margin-left:auto; margin-right:auto; }
+  .hero ul{ max-width:420px; margin-left:auto; margin-right:auto; text-align:left; }
+  .hero .cta-row{ align-items:center; }
+  .cover-wrap{ order:-1; }
+  .cover-wrap img{ transform:none; width:240px; }
+  .inside{ grid-template-columns:1fr; gap:34px; }
+  .cards{ grid-template-columns:repeat(2,1fr); }
+}
+@media(max-width:680px){
+  .section{ padding:60px 0; }
+  .hero h1{ font-size:38px; } .shead h2{ font-size:28px; } .final h2{ font-size:30px; }
+  .pains, .cards, .bonus-list, .whom{ grid-template-columns:1fr; }
+  .price .now{ font-size:46px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#topo">
+      <span class="mono">GU</span>
+      <span class="name">Glow Up Masculino</span>
+    </a>
+    <a class="btn" href="#oferta">Quero o ebook</a>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Manual definitivo &middot; Edição 2026</span>
+      <h1>Vire a sua<span class="gold">melhor versão</span></h1>
+      <p class="sub">O <b>protocolo completo</b> para transformar corpo, pele, estilo e presença — e construir a sua melhor versão em <b>90 dias</b>, mesmo começando do zero.</p>
+      <ul>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#c8a24b" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> <span><b style="color:#fff">81 páginas</b> diretas ao ponto, sem enrolação</span></li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#c8a24b" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> <span>Método de <b style="color:#fff">5 pilares</b> + protocolo de 90 dias</span></li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#c8a24b" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> <span><b style="color:#fff">5 bônus</b>: listas, tracker e checklists prontos</span></li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn--lg" href="#oferta">Começar minha transformação</a>
+        <span class="btn-note">Acesso imediato &middot; PDF para celular e computador</span>
+      </div>
+    </div>
+    <div class="cover-wrap">
+      <img src="cover.png" alt="Capa do ebook Glow Up Masculino — O Protocolo Completo">
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST ===== -->
+<div class="trust">
+  <div class="wrap">
+    <span>81 páginas</span>
+    <span>20 capítulos</span>
+    <span>5 bônus</span>
+    <span>Acesso imediato</span>
+    <span>Garantia de 7 dias</span>
+  </div>
+</div>
+
+<!-- ===== PROBLEMA ===== -->
+<section class="section section--dark">
+  <div class="wrap">
+    <div class="shead">
+      <span class="eyebrow">Soa familiar?</span>
+      <h2>Você não precisa de mais dicas soltas</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="pains">
+      <div class="pain">Já começou um treino que <b>durou três semanas</b> e parou.</div>
+      <div class="pain">Comprou produtos de skincare que ficaram <b>encostados na pia</b>.</div>
+      <div class="pain">Assiste a mil vídeos soltos e <b>nunca tem um plano</b> de verdade.</div>
+      <div class="pain">Sente que poderia <b>parecer e se sentir muito melhor</b> — sem saber por onde começar.</div>
+    </div>
+    <p class="center" style="margin-top:34px; color:#cfc8b9; font-size:18px; max-width:640px; margin-left:auto; margin-right:auto;">O problema nunca foi falta de vontade. Foi falta de um <b style="color:#fff">plano integrado</b>. Este ebook é esse plano.</p>
+  </div>
+</section>
+
+<!-- ===== PILARES ===== -->
+<section class="section">
+  <div class="wrap">
+    <div class="shead">
+      <span class="eyebrow">O método</span>
+      <h2>As 5 alavancas da sua imagem</h2>
+      <p>Tudo que muda a sua aparência e a sua presença cabe em cinco pilares — e você aprende a operar cada um.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="num">01</div><h3>O Corpo</h3><p>Composição corporal, treino e postura — a base sobre a qual tudo se apoia.</p></div>
+      <div class="card"><div class="num">02</div><h3>O Rosto</h3><p>Pele, cabelo, barba e sorriso: o que as pessoas olham primeiro.</p></div>
+      <div class="card"><div class="num">03</div><h3>A Imagem</h3><p>Estilo, caimento e presença. Como comunicar valor antes de dizer uma palavra.</p></div>
+      <div class="card"><div class="num">04</div><h3>A Vitalidade</h3><p>Sono, nutrição e stress — o motor invisível que aparece na pele e nos olhos.</p></div>
+      <div class="card"><div class="num">05</div><h3>A Execução</h3><p>Mentalidade, rotinas e o protocolo de 90 dias que faz tudo acontecer.</p></div>
+      <div class="card" style="background:var(--dark); border-color:transparent; color:#e8e3d7; display:flex; flex-direction:column; justify-content:center;">
+        <h3 style="color:var(--gold); font-size:22px;">Tudo conectado</h3>
+        <p style="color:#cfc8b9;">Não são dicas isoladas: é um sistema onde cada pilar potencializa o outro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== O QUE TEM DENTRO ===== -->
+<section class="section section--alt">
+  <div class="wrap inside">
+    <div>
+      <span class="eyebrow">Conteúdo</span>
+      <h2>O que tem dentro</h2>
+      <ul class="parts">
+        <li><span class="pn">01</span><div><b>A Fundação</b><span>Mentalidade, identidade e diagnóstico do ponto de partida.</span></div></li>
+        <li><span class="pn">02</span><div><b>O Corpo</b><span>Composição corporal, treino, postura, nutrição e sono.</span></div></li>
+        <li><span class="pn">03</span><div><b>O Rosto</b><span>Skincare, cabelo, barba, sorriso e os detalhes finais.</span></div></li>
+        <li><span class="pn">04</span><div><b>A Imagem</b><span>Estilo, presença, linguagem corporal e vitalidade.</span></div></li>
+        <li><span class="pn">05</span><div><b>A Execução</b><span>Protocolo de 90 dias, rotinas, orçamento e manutenção.</span></div></li>
+      </ul>
+    </div>
+    <div class="statbox">
+      <div class="row"><span class="k">Páginas</span><span class="v">81</span></div>
+      <div class="row"><span class="k">Capítulos</span><span class="v">20</span></div>
+      <div class="row"><span class="k">Bônus práticos</span><span class="v">5</span></div>
+      <div class="row"><span class="k">Protocolo</span><span class="v">90 dias</span></div>
+      <div class="row"><span class="k">Formato</span><span class="v">PDF</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BÔNUS ===== -->
+<section class="section">
+  <div class="wrap">
+    <div class="shead">
+      <span class="eyebrow">Vai além do conteúdo</span>
+      <h2>5 bônus para você executar</h2>
+      <p>Ferramentas prontas para sair da teoria e começar amanhã.</p>
+    </div>
+    <div class="bonus-list">
+      <div class="bonus"><span class="tag">B1</span><div><h4>Lista de compras essencial</h4><p>O que comprar em cada categoria — e por onde começar com pouco.</p></div></div>
+      <div class="bonus"><span class="tag">B2</span><div><h4>Mapa do Protocolo 90 dias</h4><p>As três fases numa olhada, para colar onde você vê todo dia.</p></div></div>
+      <div class="bonus"><span class="tag">B3</span><div><h4>FAQ &amp; os 12 erros comuns</h4><p>As armadilhas que travam a maioria — para você evitá-las.</p></div></div>
+      <div class="bonus"><span class="tag">B4</span><div><h4>Treino e dia alimentar de exemplo</h4><p>Modelos concretos de semana de treino e de alimentação.</p></div></div>
+      <div class="bonus"><span class="tag">B5</span><div><h4>Tracker de 90 dias &amp; glossário</h4><p>Tabela de progresso para imprimir e os termos descomplicados.</p></div></div>
+      <div class="bonus" style="background:var(--dark); border-color:transparent;"><span class="tag">★</span><div><h4 style="color:#fff;">Acesso vitalício</h4><p style="color:#cfc8b9;">Baixe uma vez e consulte sempre que precisar, para sempre.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PARA QUEM ===== -->
+<section class="section section--alt">
+  <div class="wrap">
+    <div class="shead">
+      <span class="eyebrow">Antes de comprar</span>
+      <h2>Para quem é (e para quem não é)</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="whom">
+      <div class="col">
+        <h3><span class="mark yes"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> É para você se…</h3>
+        <ul>
+          <li><span class="mark yes"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Decidiu parar de se deixar ao acaso e assumir o controle.</li>
+          <li><span class="mark yes"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Quer um plano claro, do básico ao avançado.</li>
+          <li><span class="mark yes"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Está disposto a executar com constância por 90 dias.</li>
+          <li><span class="mark yes"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Começa do zero ou já cuida de si e quer evoluir.</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3><span class="mark no"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M6 6l12 12M18 6L6 18"/></svg></span> Não é para você se…</h3>
+        <ul>
+          <li><span class="mark no"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M6 6l12 12M18 6L6 18"/></svg></span> Procura solução mágica da noite para o dia.</li>
+          <li><span class="mark no"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M6 6l12 12M18 6L6 18"/></svg></span> Não pretende aplicar nada do que vai aprender.</li>
+          <li><span class="mark no"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M6 6l12 12M18 6L6 18"/></svg></span> Acha que cuidar da aparência é perda de tempo.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OFERTA ===== -->
+<section class="section section--dark" id="oferta">
+  <div class="wrap">
+    <div class="shead">
+      <span class="eyebrow">A oferta</span>
+      <h2>Comece hoje a sua virada</h2>
+    </div>
+    <div class="offer-card">
+      <div class="offer-top">
+        <span class="badge">Acesso imediato</span>
+        <h3>Glow Up Masculino — O Protocolo Completo</h3>
+      </div>
+      <div class="offer-body">
+        <ul class="incl">
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#a8842f" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Ebook completo — 81 páginas, 20 capítulos</li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#a8842f" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Os 5 bônus práticos (listas, tracker, checklists)</li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#a8842f" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Protocolo de 90 dias passo a passo</li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#a8842f" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span> Acesso vitalício, em PDF para qualquer aparelho</li>
+        </ul>
+        <div class="price">
+          <div class="old">de R$ 97</div>
+          <div class="now"><small>R$</small> 47</div>
+          <div class="terms">ou 12&times; de R$ 4,77 &middot; pagamento único</div>
+        </div>
+        <!-- TROQUE o href abaixo pelo seu link de checkout (Hotmart, Kiwify, Cakto, etc.) -->
+        <a class="btn btn--lg" href="#" id="comprar">Quero meu exemplar agora</a>
+        <div class="guarantee">
+          <div class="seal">7<br>DIAS</div>
+          <p><b>Garantia incondicional de 7 dias.</b> Se não for para você, devolvemos 100% do valor. O risco é todo nosso.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section">
+  <div class="wrap">
+    <div class="shead">
+      <span class="eyebrow">Dúvidas</span>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>Como recebo o ebook?</summary><p>É 100% digital. Logo após a confirmação do pagamento, você recebe o acesso por e-mail para baixar o PDF — no celular, tablet ou computador.</p></details>
+      <details><summary>Em quanto tempo vejo resultado?</summary><p>Postura e higiene mudam na hora; pele responde em semanas; físico, em alguns meses de consistência. O protocolo de 90 dias foi desenhado para uma virada visível nesse período.</p></details>
+      <details><summary>Serve para quem está começando do zero?</summary><p>Sim. O método parte do diagnóstico do seu ponto de partida e avança por camadas, do básico ao avançado — qualquer nível encontra o seu caminho.</p></details>
+      <details><summary>Preciso de academia ou gastar muito?</summary><p>Não. Boa parte do resultado vem de hábitos gratuitos, e há um capítulo de orçamento mostrando como evoluir do baixo custo ao premium.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional. Se não for para você, é só pedir o reembolso e devolvemos todo o valor.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="section final">
+  <div class="wrap">
+    <h2>A sua melhor versão <span class="gold">começa hoje</span></h2>
+    <p>Você já tem o mapa à sua frente. A única variável que falta é a decisão de começar.</p>
+    <a class="btn btn--lg" href="#oferta">Quero o ebook agora</a>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="frow">
+      <a class="logo" href="#topo" style="color:#cfc8b9;"><span class="mono">GU</span><span class="name" style="color:#cfc8b9;">Glow Up Masculino</span></a>
+      <div>Contato: <a href="mailto:contato@suamarca.com">contato@suamarca.com</a> &middot; <a href="#">Instagram</a></div>
+    </div>
+    <p class="disc"><b>Aviso:</b> este material tem caráter educativo e informativo e não substitui a avaliação de profissionais habilitados (médico, dermatologista, nutricionista, educador físico ou dentista). Consulte um profissional antes de iniciar treinos, dietas, suplementos ou medicamentos. Resultados variam de pessoa para pessoa.</p>
+    <p>© 2026 [ Sua Marca ]. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+</body>
+</html>
